@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# macOS metadata files
+.DS_Store
+**/.DS_Store
+Paper/extra_files_results_paper_SHEAP/
+
+# FITS files (anywhere under the repo, including Ansky_MUSE)
+*.fits
+*.FITS
+*.fit
+*.FIT
+*.fts
+*.FTS
+*.pickle
+*.pkl
+*.npz
